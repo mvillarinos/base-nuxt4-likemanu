@@ -1,23 +1,25 @@
-# Nuxt Minimal Starter
+# Base Nuxt 4 Project - LikeManu
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A base Nuxt 4 project template with essential modules and configurations for rapid development.
+
+## Features
+
+- ⚡ **Nuxt 4** - Latest version with enhanced performance
+- 🎨 **Nuxt UI** - Beautiful and accessible UI components
+- 📝 **Nuxt Content** - File-based CMS for content management
+- 🖼️ **Nuxt Image** - Optimized image handling
+- 🔧 **ESLint** - Code linting and formatting
+- 📊 **TypeScript** - Type-safe development
+- 🗃️ **SQLite** - Database support with better-sqlite3
+- 🧪 **Test Utils** - Testing capabilities included
 
 ## Setup
 
-Make sure to install dependencies:
+Make sure to install dependencies with pnpm:
 
 ```bash
-# npm
-npm install
-
-# pnpm
+# pnpm (recommended)
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
 ## Development Server
